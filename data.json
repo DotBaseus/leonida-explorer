@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-06",
+  "sources": [
+    {
+      "id": "release",
+      "title": "Rockstar · Lanzamiento",
+      "url": "https://www.rockstargames.com/VI/out-now",
+      "kind": "Oficial",
+      "note": "Disponible desde el 19/11/2026 en PS5 y Xbox Series X|S."
+    },
+    {
+      "id": "map",
+      "title": "Rockstar · Mapa oficial",
+      "url": "https://www.rockstargames.com/VI/media/artwork-wallpapers",
+      "kind": "Oficial",
+      "note": "Póster de Leonida descargado desde el cuadro de variantes oficial. © Rockstar Games."
+    },
+    {
+      "id": "cars",
+      "title": "ALLGTA World · Vehículos raros",
+      "url": "https://allgtaworld.com/guides/gta-6-rare-cars",
+      "kind": "Guía secundaria",
+      "note": "Recopila informes de otros medios; no verifica coordenadas exactas ni garantiza apariciones."
+    },
+    {
+      "id": "treasure",
+      "title": "ALLGTA World · Tesoros de Kenton",
+      "url": "https://allgtaworld.com/guides/gta-6-kenton-treasure",
+      "kind": "Guía secundaria",
+      "note": "Contiene discrepancias de recuentos y desbloqueos. Consultar requisitos en la partida."
+    },
+    {
+      "id": "atlas",
+      "title": "GTA Addict · Mapa interactivo externo",
+      "url": "https://gtaaddict.com/gta-6/map/",
+      "kind": "Comunidad",
+      "note": "Mapa comunitario externo. Sus puntos y progreso no se importan ni se sincronizan aquí."
+    }
+  ],
+  "items": [
+    {
+      "id": "kenton-ocio",
+      "name": "Primera inmersión de Kenton",
+      "category": "botin",
+      "chapter": 1,
+      "region": "Key Lento",
+      "source": "treasure",
+      "description": "La guía vincula esta inmersión a Island Dreams, en el capítulo 1. Sigue la misión y sus indicaciones dentro del juego.",
+      "condition": "Desbloqueo según guía secundaria; sin posición exacta verificada.",
+      "platform": "PS5",
+      "platformEvidence": "El juego está disponible en PS5; el hallazgo no se ha contrastado específicamente en esta plataforma.",
+      "position": null,
+      "confidence": "Reportado por guía"
+    },
+    {
+      "id": "cultivator",
+      "name": "Vapid Cultivator Sandking",
+      "category": "vehiculo",
+      "chapter": null,
+      "region": "Grassrivers",
+      "source": "cars",
+      "description": "La guía lo sitúa en Industrial Weed Grow. No establece un capítulo mínimo comprobado.",
+      "condition": "Disponibilidad en capítulo 1 y PS5 sin verificar.",
+      "platform": "PS5",
+      "platformEvidence": "El juego está disponible en PS5; el hallazgo no se ha contrastado específicamente en esta plataforma.",
+      "position": null,
+      "confidence": "Reportado por guía"
+    },
+    {
+      "id": "smuggler",
+      "name": "Vapid Smuggler Caracara",
+      "category": "vehiculo",
+      "chapter": 2,
+      "region": "Port Gellhorn",
+      "source": "cars",
+      "description": "Reportado en Brooks Boatworks, asociado por la guía al capítulo 2.",
+      "condition": "Ubicación descrita, sin coordenadas verificadas.",
+      "platform": "PS5",
+      "platformEvidence": "El juego está disponible en PS5; el hallazgo no se ha contrastado específicamente en esta plataforma.",
+      "position": null,
+      "confidence": "Reportado por guía"
+    },
+    {
+      "id": "teniente",
+      "name": "Albany Teniente Manana",
+      "category": "vehiculo",
+      "chapter": 2,
+      "region": "Hamlet",
+      "source": "cars",
+      "description": "Reportado en Nova Auto Junkyard. La guía lo vincula al capítulo 2.",
+      "condition": "No se ofrece como hallazgo del capítulo 1.",
+      "platform": "PS5",
+      "platformEvidence": "El juego está disponible en PS5; el hallazgo no se ha contrastado específicamente en esta plataforma.",
+      "position": null,
+      "confidence": "Reportado por guía"
+    },
+    {
+      "id": "penumbra",
+      "name": "Maibatsu Penumbra especial",
+      "category": "vehiculo",
+      "chapter": null,
+      "region": "Vespucci Island",
+      "source": "cars",
+      "description": "La recopilación atribuye este hallazgo a un único medio; requiere corroboración.",
+      "condition": "Capítulo, aparición y posición exacta pendientes.",
+      "platform": "PS5",
+      "platformEvidence": "El juego está disponible en PS5; el hallazgo no se ha contrastado específicamente en esta plataforma.",
+      "position": null,
+      "confidence": "Reportado por guía"
+    }
+  ]
+}
