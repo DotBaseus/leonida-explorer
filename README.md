@@ -1,45 +1,63 @@
-# Leonida Explorer
+# Leonida Explorer · Guía de partida
 
-PWA estática en español para GitHub Pages. Sin instalación de dependencias ni compilación.
+PWA estática en español, preparada para GitHub Pages. Revisión: 9 de diciembre de 2026.
 
-## Publicación
+## Contenido y límites
 
-1. Descomprime el ZIP y abre la carpeta `leonida-explorer`.
-2. En https://github.com/DotBaseus/leonida-explorer usa **Add file → Upload files**. Sube el contenido de la carpeta a la raíz de `main` (no el ZIP ni una carpeta contenedora). Conserva `.nojekyll` si usas Git; no es imprescindible para estos archivos si la carga web lo oculta.
-3. Guarda los cambios. En **Settings → Pages → Build and deployment**, elige **Deploy from a branch**, **main**, **/(root)** y **Save**.
-4. Espera al despliegue correcto en Actions. Abre https://dotbaseus.github.io/leonida-explorer/ .
-5. En iPhone, abre en Safari → Compartir → Añadir a pantalla de inicio. Deja terminar la primera carga y comprueba el mensaje «App y mapa preparados para uso sin conexión».
+Las ocho secciones son Mapa, Vehículos, Botines, Equipamiento, Desbloqueos, Rutas, Perdibles y Mi partida. El catálogo conserva las 21 fichas originales, sus descripciones, instrucciones, prioridades y búsquedas de videoguías. Los enlaces originales a YouTube son búsquedas, no vídeos concretos verificados.
 
-Documentación: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+Esta edición recupera el catálogo original completo, pero **no es una guía exhaustiva ni íntegramente verificada del juego**. Las fichas distinguen Reportado, Discrepancia y Pendiente. Reportado significa que existe una fuente publicada; no significa prueba personal en PS5. Los capítulos heredados se identifican como originales y pueden requerir corrección. La lista de perdibles tampoco es exhaustiva.
 
-## Incluye
+El mapa utiliza el póster de Rockstar con zoom, arrastre y referencias regionales seleccionables. Los botones abren las fichas de cada región; **no representan posiciones exactas de objetos**. No hay coordenadas de hallazgos verificadas ni fotografías verificadas de variantes. Los módulos quedan preparados sin imágenes o marcadores ficticios. Las rutas son listas de paradas editables, sin navegación GPS ni cálculo de distancias.
 
-- Mapa oficial de Rockstar (2805 × 3840) con zoom, arrastre, pellizco y teclado (+, −, flechas, 0). Sin puntos de hallazgos ficticios.
-- Cinco fichas editoriales de vehículos/botines con enlaces, requisitos y límites de verificación. Filtro inicial: capítulo 1. Los capítulos 2 y desconocidos quedan excluidos de ese filtro.
-- Perfil PS5: confirma plataforma del juego, no pruebas independientes de cada hallazgo en PS5.
-- Progreso de fichas y notas personales en localStorage. Exportación JSON con alternativa de texto seleccionable e importación combinada, validada y limitada a 3 MB.
-- Caché sin conexión de la aplicación, datos y mapa. Los sitios externos necesitan internet.
+Configuración inicial: PS5, hasta capítulo 1, spoilers permitidos. Los vehículos exclusivos y botines tienen prioridad editorial. Cambia a Todos / sin confirmar para consultar fichas de capítulos posteriores o desconocidos.
 
-## Fuentes y certeza
+## Pictogramas y filtros del mapa
 
-Consultadas el **6 de diciembre de 2026**. Rockstar confirma lanzamiento el 19/11/2026 en PS5 y Xbox Series X|S: https://www.rockstargames.com/VI/out-now .
+🏎️ vehículos, 💰 botines, 💎 alto valor, 🔐 cajas fuertes, 🎒 equipo, 🏠 garajes/refugios, ⚠️ perdibles, 📍 tu posición manual, ✓ completado. Las categorías sin fichas documentadas permanecen vacías.
 
-Mapa descargado desde el cuadro «Mapa de Leónida y póster del arte de la portada» de https://www.rockstargames.com/VI/media/artwork-wallpapers . Imagen original: https://www.rockstargames.com/VI/_next/static/media/Leonida_Map_Poster.08ir77j-.26ny.jpg?akim=1&imdensity=1&imwidth=3840 . © Rockstar Games. No se concede una licencia sobre sus materiales por incluirlos en este proyecto; se mantiene su atribución y enlace oficial.
+En una ficha, pulsa Situar mi hallazgo en el mapa y selecciona el punto que hayas observado al jugar. Se guarda como ubicación personal con borde discontinuo; no se convierte en ubicación verificada. Puedes moverlo o quitarlo. Al pulsar su pictograma se abre su ficha. Tu posición se indica manualmente con 📍; no utiliza GPS. También puedes desplazar el mapa con flechas y pulsar Enter para colocar el punto en el centro.
 
-Las fichas resumen https://allgtaworld.com/guides/gta-6-rare-cars y https://allgtaworld.com/guides/gta-6-kenton-treasure . Son fuentes secundarias con informes de terceros, no hallazgos comprobados personalmente. No se reutiliza ninguna ubicación de la conversación anterior. No hay coordenadas de botines/vehículos verificadas incorporadas. El mapa externo https://gtaaddict.com/gta-6/map/ es un recurso comunitario independiente.
+Los filtros Superior a $5.000 y Superior a $10.000 son estrictos, se aplican solo a botines de valor reportado y excluyen valores desconocidos y venta de vehículos. El centro de investigación incluye un valor nominal de billetes marcados; su ficha separa ese importe del efectivo. No es una promesa de ingreso neto. Las posiciones personales se incluyen en la exportación JSON.
 
-`data.json` conserva fuentes, fecha, condiciones y `position: null`. No rellenes posiciones a partir de nombres de zonas. Para añadir marcadores en el futuro se necesita evidencia puntual, versión del juego, plataforma, capítulo, permiso de uso de los datos y correspondencia con los píxeles de esta imagen. El contenedor `#markers` está preparado; el renderizado de puntos se deja deliberadamente sin activar hasta disponer de datos verificados.
+## Durante la partida
 
-## Datos personales y copias
+1. Selecciona una región o busca un nombre, lugar o código.
+2. Abre la ficha y revisa su estado de verificación y requisitos.
+3. Marca Conseguido, escribe notas y añade ingresos reales. Se guardan en este navegador.
+4. Añade fichas a Mi ruta y ordena las paradas con Subir.
+5. En Mi partida, exporta una copia JSON. Importar fusiona hallazgos y rutas; ante notas o ingresos duplicados conserva los locales.
 
-No hay cuentas, analítica, servicios remotos de guardado ni conexión a PS5. El navegador puede borrar localStorage/caché. Exporta periódicamente. La importación añade completados y combina notas por ID; ante un ID repetido conserva la nota local. El porcentaje mide las cinco fichas, no el 100% del juego. No se exportan preferencias visuales ni el mapa.
+Los ingresos acumulados suman únicamente lo anotado en hallazgos conseguidos; no representan el saldo del juego. El progreso no se sincroniza con PS5 ni entre dispositivos. Borrar los datos del navegador elimina el guardado: exporta antes. El progreso de la primera PWA se conserva como copia anterior; identificadores distintos no se convierten en equivalencias inventadas.
 
-## Desarrollo y actualizaciones
+## Publicar en GitHub Pages
 
-Sirve esta carpeta por HTTP local para desarrollar (no abras index.html mediante file://). En producción se necesita HTTPS. Todos los recursos usan rutas relativas para funcionar bajo `/leonida-explorer/`.
+1. Descomprime el ZIP y sube los archivos interiores a la raíz de `DotBaseus/leonida-explorer`, sustituyendo los del mismo nombre.
+2. En Settings → Pages, selecciona Deploy from a branch, rama main y carpeta /(root).
+3. Espera al despliegue de Pages en Actions.
+4. Abre https://dotbaseus.github.io/leonida-explorer/ y comprueba las ocho pestañas.
 
-Tras modificar archivos, aumenta el sufijo de `CACHE` en `sw.js`. El trabajador nuevo espera a que se cierren las pestañas anteriores; cierra la app y vuelve a abrirla para actualizar. La activación solo elimina cachés con prefijo `leonida-explorer-`, nunca las de otros proyectos.
+No necesita compilación, claves ni servidor de aplicación. Los archivos usan rutas relativas para funcionar dentro de /leonida-explorer/.
 
-Archivos: index.html, style.css, app.js, data.json, manifest.webmanifest, sw.js, mapa-oficial.jpg, icon.svg, icon-192.png, icon-512.png y .nojekyll.
+## Instalación y actualizaciones
 
-Proyecto de fans independiente, sin afiliación a Rockstar Games ni Take-Two.
+Abre la web con conexión y espera a Modo sin conexión preparado. Usa Instalar aplicación o Añadir a pantalla de inicio en un navegador compatible. Las fuentes y videoguías externas requieren conexión.
+
+Después de una actualización, abre la web con conexión, cierra todas sus pestañas y ventanas instaladas y vuelve a abrirla. Esto permite activar la caché nueva sin interrumpir una sesión. El guardado local se conserva. Al modificar archivos aumenta la versión CACHE en sw.js.
+
+## Fuentes
+
+- Lanzamiento y plataformas: https://www.rockstargames.com/VI/out-now
+- Póster oficial: https://www.rockstargames.com/VI/media/artwork-wallpapers
+- Localizaciones reportadas: https://teamup.pro/g/gta6/locations
+- Recopilación de vehículos: https://gta6.oana-art.com/vehicles.html
+- Lista de Randy: https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/
+- Vehículos raros: https://allgtaworld.com/guides/gta-6-rare-cars
+
+Cada ficha incluye su fuente cuando existe y conserva por separado el contenido original pendiente. Rockstar anuncia disponibilidad desde el 19 de noviembre de 2026 para PS5 y Xbox Series X|S; consultado el 9 de diciembre de 2026.
+
+## Archivos
+
+index.html, guide.css, guide.js y guide.json forman la aplicación actual. manifest.webmanifest y sw.js aportan instalación y caché sin conexión. mapa-oficial.jpg e iconos son recursos locales. app.js, style.css y data.json son archivos de la edición anterior conservados por compatibilidad documental; no se cargan en esta versión.
+
+Guía independiente y no afiliada. Cartografía y marcas pertenecen a Rockstar Games y sus titulares; el póster mantiene su atribución. No se concede una licencia nueva sobre recursos de terceros.
